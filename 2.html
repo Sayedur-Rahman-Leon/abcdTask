@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="University Admission System">
+    <meta name="description" content="Online admission form for new students.">
+    <meta name="keywords" content="university, admission, form, student, application">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Admission Form</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f9f9f9; }
+        h1 { text-align: center; color: #333; }
+        form { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        fieldset { margin-bottom: 20px; border: 1px solid #ccc; padding: 15px; }
+        legend { font-weight: bold; color: #444; }
+        label { display: block; margin-top: 10px; }
+        input, select, textarea { width: 100%; padding: 8px; margin-top: 5px; }
+        .buttons { text-align: center; }
+        button { padding: 10px 20px; margin: 10px; border: none; border-radius: 4px; cursor: pointer; }
+        button[type="submit"] { background: #333; color: #fff; }
+        button[type="reset"] { background: #ccc; }
+    </style>
+</head>
+<body>
+    <h1>University Admission Form</h1>
+    <form action="#" method="post" enctype="multipart/form-data">
+        
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+            
+            <label for="fname">Full Name:</label>
+            <input type="text" id="fname" name="fname" maxlength="50" required>
+            
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="Male" required> Male
+            <input type="radio" id="female" name="gender" value="Female"> Female
+            <input type="radio" id="other" name="gender" value="Other"> Other
+            
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+            
+            <label>Interests:</label>
+            <input type="checkbox" name="interests" value="Sports"> Sports
+            <input type="checkbox" name="interests" value="Music"> Music
+            <input type="checkbox" name="interests" value="Coding"> Coding
+            <input type="checkbox" name="interests" value="Reading"> Reading
+        </fieldset>
+        
+        <!-- Academic Information -->
+        <fieldset>
+            <legend>Academic Information</legend>
+            
+            <label for="ssc">SSC Result:</label>
+            <input type="text" id="ssc" name="ssc" maxlength="10" required>
+            
+            <label for="hsc">HSC Result:</label>
+            <input type="text" id="hsc" name="hsc" maxlength="10" required>
+            
+            <label for="department">Preferred Department:</label>
+            <select id="department" name="department" required>
+                <option value="">--Select Department--</option>
+                <option value="CSE">Computer Science & Engineering</option>
+                <option value="EEE">Electrical & Electronic Engineering</option>
+                <option value="BBA">Business Administration</option>
+                <option value="English">English Literature</option>
+            </select>
+            
+            <label for="documents">Upload Documents (Transcript/Resume):</label>
+            <input type="file" id="documents" name="documents" required>
+        </fieldset>
+        
+        <!-- Buttons -->
+        <div class="buttons">
+            <button type="submit">Submit Application</button>
+            <button type="reset">Reset Form</button>
+        </div>
+    </form>
+</body>
+</html>

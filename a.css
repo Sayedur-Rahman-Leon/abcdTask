@@ -1,0 +1,18 @@
+nav{
+    background-color: black;
+    color:white;
+    text-decoration: none;
+    height: 25px;
+    text-align: center;
+}
+h1,p {
+    background-color: aqua;
+    color:aliceblue;
+    font-family: arial;
+    text-align: center;
+}
+#g{
+    background-color: brown;
+    color:aliceblue;
+    text-align:center;
+}

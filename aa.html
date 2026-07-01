@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Your Name">
+    <meta name="description" content="Product Information Boxes for Online Store">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Information Boxes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+        .product-box {
+            display: inline-block;       /* Show boxes side by side */
+            width: 250px;
+            margin: 15px;
+            padding: 15px;
+            border: 2px solid #ccc;
+            background-color: #fff;
+            text-align: center;
+            vertical-align: top;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+        .product-box:hover {
+            outline: 3px solid #333;     /* Outline effect on hover */
+            outline-offset: 5px;
+        }
+        .product-box img {
+            width: 150px;
+            height: auto;
+            border-radius: 6px;
+        }
+        .product-box h3 {
+            margin: 10px 0;
+            color: #333;
+        }
+        .product-box p {
+            font-size: 0.95em;
+            color: #555;
+            margin: 10px 0;
+        }
+        .product-box .price {
+            font-weight: bold;
+            color: #0066cc;
+            margin: 10px 0;
+        }
+        .product-box a {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #333;
+            color: #fff;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+        .product-box a:hover {
+            background-color: #0066cc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Our Featured Products</h1>
+
+    <!-- Laptop -->
+    <div class="product-box">
+        <img src="https://via.placeholder.com/150x100?text=Laptop" alt="Laptop">
+        <h3>Laptop UltraBook Z</h3>
+        <p>Powerful Intel i7, 16GB RAM, 512GB SSD, sleek design.</p>
+        <p class="price">$899</p>
+        <a href="#">Buy Now</a>
+    </div>
+
+    <!-- Headphones -->
+    <div class="product-box">
+        <img src="https://via.placeholder.com/150x100?text=Headphones" alt="Headphones">
+        <h3>Wireless Headphones Pro</h3>
+        <p>Noise-cancelling, 30-hour battery life, immersive sound.</p>
+        <p class="price">$199</p>
+        <a href="#">Buy Now</a>
+    </div>
+
+    <!-- Smartwatch -->
+    <div class="product-box">
+        <img src="https://via.placeholder.com/150x100?text=Smartwatch" alt="Smartwatch">
+        <h3>Smartwatch Active 3</h3>
+        <p>Heart-rate monitor, GPS, waterproof, 7-day battery life.</p>
+        <p class="price">$149</p>
+        <a href="#">Buy Now</a>
+    </div>
+</body>
+</html>
